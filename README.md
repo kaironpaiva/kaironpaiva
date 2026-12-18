@@ -6,7 +6,7 @@ Atuo transformando requisitos complexos de negócio em soluções práticas, est
 
 - 🔭 **Foco atual:** Arquitetura de sistemas web, pipelines de dados (ETL) e integrações.
 - 🛠️ **Dia a dia:** PHP/Laravel, Python, bancos de dados relacionais e infraestrutura Linux.
-- 💬 **Me pergunte sobre:** Desenvolvimento web, otimização de consultas SQL, APIs e automação de processos.
+- 💬 **Me pergunte sobre:** Desenvolvimento web, APIs e automação de processos.
 
 ---
 
